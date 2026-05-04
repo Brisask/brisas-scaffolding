@@ -1,0 +1,315 @@
+# 🏗️ Brisas Scaffolding - Git Ignore Configuration
+
+# ===========================================
+# 🌐 ENVIRONMENT FILES
+# ===========================================
+.env
+.env.local
+.env.backup
+.env.production
+.env.staging
+
+# ===========================================
+# 📊 LOGS & DEBUGGING
+# ===========================================
+*.log
+laravel.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ===========================================
+# 🐳 DOCKER & VOLUMES
+# ===========================================
+docker-compose.override.yml
+.docker/
+volumes/
+data/
+
+# ===========================================
+# 💾 DATABASE FILES
+# ===========================================
+*.sqlite
+*.sqlite3
+*.db
+database.sqlite
+database.sqlite-journal
+mysql_data/
+postgres_data/
+redis_data/
+
+# ===========================================
+# 📦 DEPENDENCIES & MODULES
+# ===========================================
+node_modules/
+vendor/
+bower_components/
+jspm_packages/
+
+# Composer
+composer.lock
+composer.phar
+/vendor
+
+# NPM
+package-lock.json
+yarn.lock
+.pnpm-lock.yaml
+
+# ===========================================
+# 🏗️ BUILD & DIST FILES
+# ===========================================
+/public/build
+/public/hot
+/public/storage
+/public/mix-manifest.json
+/public/js/app.js
+/public/css/app.css
+
+# Build outputs
+build/
+dist/
+out/
+.next/
+.nuxt/
+.vuepress/dist
+
+# ===========================================
+# ⚡ CACHE & TEMPORARY FILES
+# ===========================================
+# Laravel specific
+bootstrap/cache/*.php
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/logs/*
+
+# Application cache
+.phpunit.result.cache
+.phpunit.cache/
+/storage/pail
+
+# General cache
+.cache/
+.temp/
+.tmp/
+*.tmp
+*.temp
+
+# ===========================================
+# 🔑 SECURITY & KEYS
+# ===========================================
+*.key
+*.pem
+*.p12
+*.pfx
+auth.json
+.env.secrets
+
+# SSH Keys
+.ssh/
+id_rsa
+id_rsa.pub
+
+# SSL Certificates
+ssl/
+certs/
+*.crt
+*.cert
+
+# ===========================================
+# 💻 DEVELOPMENT TOOLS
+# ===========================================
+# IDEs
+.vscode/
+.idea/
+.fleet/
+.nova/
+.zed/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===========================================
+# 🧪 TESTING & COVERAGE
+# ===========================================
+coverage/
+.coverage
+.nyc_output
+.coverage.xml
+phpunit.xml
+/.phpunit.cache
+_coverage/
+lcov.info
+
+# Test databases
+testing.sqlite
+test.db
+
+# ===========================================
+# 📱 MOBILE & HYBRID
+# ===========================================
+# React Native
+.expo/
+.expo-shared/
+
+# Cordova
+platforms/
+plugins/
+www/
+
+# ===========================================
+# 🔧 CONFIGURATION OVERRIDES
+# ===========================================
+# Docker overrides
+docker-compose.local.yml
+docker-compose.dev.yml
+docker-compose.prod.yml
+
+# Local configurations
+config/local.php
+config/development.php
+.env.*.local
+
+# ===========================================
+# 📈 ANALYTICS & MONITORING
+# ===========================================
+# Error tracking
+.sentryclirc
+
+# Monitoring
+.newrelic.ini
+newrelic.log
+
+# ===========================================
+# 🚀 DEPLOYMENT FILES
+# ===========================================
+# Deployment artifacts
+deployment/
+releases/
+.deploy/
+
+# CI/CD
+.github/workflows/secrets/
+
+# ===========================================
+# 📚 DOCUMENTATION BUILDS
+# ===========================================
+docs/_build/
+site/
+
+# ===========================================
+# 🏷️ MISC IGNORES
+# ===========================================
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage
+*.lcov
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env.test.local
+.env.production.local
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Local packages (if using local development packages)
+/packages/*/dist
+/packages/*/node_modules
+
+# ===========================================
+# 🏗️ SCAFFOLDING SPECIFIC
+# ===========================================
+# Local customizations
+/admincentral/storage/app/custom/
+/apibrisas/storage/app/custom/
+
+# User uploads
+/admincentral/public/uploads/
+/apibrisas/public/uploads/
+
+# Local scripts
+run-local.sh
+deploy-local.sh
+backup-local.sh
+
+# Performance testing
+/performance-tests/
+/load-tests/
+
+# Custom configurations
+custom.yml
+local-overrides.yml
